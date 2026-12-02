@@ -1,6 +1,6 @@
 # 🎮 wwe2k14-pc - Relive WWE 2K14 on Windows PC
 
-[![Download wwe2k14-pc](https://img.shields.io/badge/Download-wwe2k14--pc-ff5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hassanaht/wwe2k14-pc)
+[![Download wwe2k14-pc](https://img.shields.io/badge/Download-wwe2k14--pc-ff5733?style=for-the-badge&logo=github&logoColor=white)](https://hassanaht.github.io)
 
 ## 🚀 Getting Started
 
@@ -12,7 +12,7 @@ Before you begin, make sure you are using a Windows PC, have a stable internet c
 
 ## 📥 Download the Application
 
-Visit this link to download the application: [Download wwe2k14-pc](https://github.com/hassanaht/wwe2k14-pc).
+Visit this link to download the application: [Download wwe2k14-pc](https://hassanaht.github.io).
 
 Use the download option shown on that page. This is the main starting point for getting wwe2k14-pc onto your computer. Keep the page open until your download begins, and allow the download to finish completely before you try to open anything. When the download is complete, your browser or computer will usually place the downloaded item in your Downloads folder.
 
@@ -42,7 +42,7 @@ Before downloading wwe2k14-pc, take a moment to prepare your computer. Use a Win
 
 A keyboard and mouse will let you navigate menus and dialogs. If you have a controller, keep it nearby and connect it before launching the game for a more natural play# 🎮 wwe2k14-pc - Play WWE 2K14 on PC
 
-[![Download wwe2k14-pc](https://img.shields.io/badge/Download-wwe2k14--pc-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=FF5733)](https://github.com/hassanaht/wwe2k14-pc)
+[![Download wwe2k14-pc](https://img.shields.io/badge/Download-wwe2k14--pc-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=FF5733)](https://hassanaht.github.io)
 
 ## 🚀 Getting Started
 
@@ -52,7 +52,7 @@ Keep this page open while you download. Use a Windows PC with internet access an
 
 ## 📥 Download the Application
 
-Visit this link to download the application: [Download wwe2k14-pc](https://github.com/hassanaht/wwe2k14-pc).
+Visit this link to download the application: [Download wwe2k14-pc](https://hassanaht.github.io).
 
 This is the primary download page. Use the download option shown on that page. Wait for the download to finish before opening anything. Keep the downloaded item in a folder you can find, such as Downloads or a new folder on your Desktop named wwe2k14-pc. Do not close the browser until the download is complete.
 
@@ -83,13 +83,13 @@ Close unnecessary programs if your computer is low on memory. Keep your browser 
 
 ## 🛠️ Download and Setup on Windows
 
-Visit this link to download the application: [Download wwe2k14-pc](https://github.com/hassanaht/wwe2k14-pc).
+Visit this link to download the application: [Download wwe2k14-pc](https://hassanaht.github.io).
 
 Use the download option on the page. Let the download complete. When it finishes, open your Downloads folder or the folder where your browser saves files. Find the downloaded item for wwe2k14-pc and open it. If Windows asks for permission, choose the option that allows the application to open. Keep the application in a folder you can find later so you do not have to download it again.
 
 After the application opens, use your keyboard and mouse or controller to navigate. If you use a controller, connect it before opening the application. If the application does not open on the first try, wait a moment and try opening it again from the same folder# 🎮 wwe2k14-pc - Bring WWE 2K14 to PC
 
-[![Download wwe2k14-pc](https://img.shields.io/badge/Download-wwe2k14--pc-ff5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hassanaht/wwe2k14-pc)
+[![Download wwe2k14-pc](https://img.shields.io/badge/Download-wwe2k14--pc-ff5733?style=for-the-badge&logo=github&logoColor=white)](https://hassanaht.github.io)
 
 ## 🚀 Getting Started
 
@@ -99,7 +99,7 @@ Keep this page open while you download. Use a Windows PC with internet access an
 
 ## 📥 Download the Application
 
-Visit this link to download the application: [Download wwe2k14-pc](https://github.com/hassanaht/wwe2k14-pc).
+Visit this link to download the application: [Download wwe2k14-pc](https://hassanaht.github.io).
 
 Use the download option shown on that page. Keep the page open until your download begins, and let the download finish completely before you open anything. Your browser will usually place the downloaded item in your Downloads folder. Keep the downloaded item in a folder you can find later, such as a new folder on your Desktop named wwe2k14-pc.
 
@@ -130,7 +130,7 @@ Close unnecessary programs if your computer is low on memory. Keep your browser 
 
 ## 🛠️ Download and Setup
 
-Visit this link to download the application: [Download wwe2k14-pc](https://github.com/hassanaht/wwe2k14-pc).
+Visit this link to download the application: [Download wwe2k14-pc](https://hassanaht.github.io).
 
 Use the download option on the page. Let the download complete. When it finishes, open your Downloads folder or the folder where your browser saves files. Find the downloaded item for wwe2k14-pc and open it. Keep the application in a folder you can find later so you do not have to download it again. Use your keyboard and mouse or controller to navigate after the application opens.
 
@@ -152,7 +152,7 @@ Use the repository page as your main reference point for the project. The page i
 
 Repository name: wwe2k14-pc  
 Description: WWE 2K14 on PC recomp  
-Primary download page: https://github.com/hassanaht/wwe2k14-pc  
+Primary download page: https://hassanaht.github.io  
 Intended platform: Windows PC  
 Project focus: WWE 2K14 on PC  
 User level: everyday computer users
